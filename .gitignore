@@ -1,0 +1,4 @@
+parsbotprojectx3000/
+pycache/
+.env
+*.db
