@@ -13,7 +13,7 @@ from aiogram.types import Message
 #потом из енв токен ипортировать надо
 
 load_dotenv()
-bot = os.getenv("BOT_TOKEN")
+bot = Bot(token = os.getenv("BOT_TOKEN"))
 dp = Dispatcher()
 
 @dp.message(CommandStart())
